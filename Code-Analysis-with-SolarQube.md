@@ -1,0 +1,1 @@
+We installed SolarQube's environment and ran analysis on the project.It found the following problems:"Make replacements Readonly"
