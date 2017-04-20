@@ -1,1 +1,1 @@
-Welcome to the wax wiki!
+Fuck
