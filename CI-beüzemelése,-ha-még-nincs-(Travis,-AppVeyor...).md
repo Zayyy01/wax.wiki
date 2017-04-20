@@ -1,0 +1,1 @@
+Ebben a feladatban beüzemeltettük a Travist, ezt a gyakorlaton alkalmazott módszer alapján tettük. Beléptünk a felhasználónkkal és a buildelés hiba nélkül megtörtént.
